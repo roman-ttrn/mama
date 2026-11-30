@@ -192,11 +192,9 @@
   }
   .photo:hover .cap{opacity:1;transform:translateY(0);}
   /* раскладка */
-  .p1{grid-column:span 3;aspect-ratio:4/5;}
-  .p2{grid-column:span 3;aspect-ratio:4/5;}
-  .p3{grid-column:span 2;aspect-ratio:4/5;}
-  .p4{grid-column:span 2;aspect-ratio:4/5;}
-  .p5{grid-column:span 2;aspect-ratio:4/5;}
+  .p1,.p2{grid-column:span 3;aspect-ratio:4/5;}
+  .p3,.p4,.p5,.p6,.p7,.p8{grid-column:span 2;aspect-ratio:4/5;}
+  .p9,.p10{grid-column:span 3;aspect-ratio:4/5;}
 
   /* ---------- ФИНАЛ ---------- */
   .final{
@@ -215,8 +213,8 @@
 
   @media (max-width:720px){
     .gallery{grid-template-columns:repeat(2,1fr);gap:16px;}
-    .p1,.p2{grid-column:span 2;}
-    .p3,.p4,.p5{grid-column:span 1;}
+    .p1,.p2,.p9,.p10{grid-column:span 2;}
+    .p3,.p4,.p5,.p6,.p7,.p8{grid-column:span 1;}
   }
 </style>
 </head>
@@ -259,11 +257,16 @@
 </div>
 
 <section class="gallery">
-  <figure class="photo p1"><img src="assets/mama1.jpg" alt="Мама"><figcaption class="cap">Самая красивая 💛</figcaption></figure>
-  <figure class="photo p2"><img src="assets/mama2.jpg" alt="Мама с подругой"><figcaption class="cap">Ценю тебя 🤍</figcaption></figure>
-  <figure class="photo p3"><img src="assets/mama3.jpg" alt="Мама в путешествии"><figcaption class="cap">Столько жизни и радости ✨</figcaption></figure>
-  <figure class="photo p4"><img src="assets/mama4.jpg" alt="Мама с детьми"><figcaption class="cap">Ты всегда нас обнимаешь 🤍</figcaption></figure>
-  <figure class="photo p5"><img src="assets/mama5.jpg" alt="Мама и дети"><figcaption class="cap">Мама, которая всё успевает</figcaption></figure>
+  <figure class="photo p1"><img src="assets/mama1.jpg" alt="Мама и сын на море"><figcaption class="cap">Наши путешествия — мои любимые воспоминания 🌊</figcaption></figure>
+  <figure class="photo p2"><img src="assets/mama2.jpg" alt="Мама с детьми"><figcaption class="cap">Ты рядом с самого детства 🤍</figcaption></figure>
+  <figure class="photo p3"><img src="assets/mama3.jpg" alt="Мама с детьми дома"><figcaption class="cap">Ты держишь нас с первых дней 💛</figcaption></figure>
+  <figure class="photo p4"><img src="assets/mama4.jpg" alt="Портрет мамы"><figcaption class="cap">Красивая — всегда ✨</figcaption></figure>
+  <figure class="photo p5"><img src="assets/mama5.jpg" alt="Мама с сыновьями"><figcaption class="cap">Мы и есть твоё счастье 🤍</figcaption></figure>
+  <figure class="photo p6"><img src="assets/mama6.jpg" alt="Вся семья на выпускном"><figcaption class="cap">Гордимся тобой всей семьёй 🎓</figcaption></figure>
+  <figure class="photo p7"><img src="assets/mama7.jpg" alt="Мама на выпускном"><figcaption class="cap">Этот важный день — вместе 🎉</figcaption></figure>
+  <figure class="photo p8"><img src="assets/mama8.jpg" alt="Мама с сыном и букетом"><figcaption class="cap">Столько нежности в одном кадре 🤍</figcaption></figure>
+  <figure class="photo p9"><img src="assets/mama9.jpg" alt="Мама и сын"><figcaption class="cap">Спасибо, что всегда рядом 🌷</figcaption></figure>
+  <figure class="photo p10"><img src="assets/mama10.jpg" alt="Мама"><figcaption class="cap">Ты — моя опора 💛</figcaption></figure>
 </section>
 
 <!-- ============ ФИНАЛ ============ -->
